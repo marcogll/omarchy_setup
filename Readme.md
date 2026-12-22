@@ -1,5 +1,8 @@
 # 🌀 Omarchy Setup Script v3.5.0
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Script de configuración **modular** y **personalizado** para **Arch Linux / Omarchy**. Esta herramienta automatiza la instalación de aplicaciones y la vinculación de mis dotfiles personales.
 
 ## 📝 Cambios Recientes (v3.5.0)
